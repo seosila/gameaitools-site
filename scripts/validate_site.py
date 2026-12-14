@@ -19,7 +19,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE_ORIGIN = "https://gameaitools.com"
 SITEMAP_PATH = ROOT / "sitemap.xml"
 ROBOTS_PATH = ROOT / "robots.txt"
+NOINDEX_PAGES = {"404.html", "contact.html", "privacy.html", "terms.html", "affiliate-disclosure.html"}
 BREADCRUMB_PAGES = {
+    "about.html",
     "ai-game-coding-tools.html", "ai-3d-game-assets.html",
     "ai-2d-game-art-tools.html", "ai-game-audio-tools.html",
     "ai-game-animation-tools.html", "ai-npc-tools-for-games.html",
@@ -39,6 +41,8 @@ class PageParser(HTMLParser):
         self.favicons: list[str] = []
         self.open_graph: dict[str, list[str]] = {}
         self.twitter_cards: list[str] = []
+        self.robots: list[str] = []
+        self.twitter_fields: dict[str, list[str]] = {}
         self.ids: list[str] = []
         self.links: list[str] = []
         self.jsonld_parts: list[list[str]] = []
@@ -60,6 +64,10 @@ class PageParser(HTMLParser):
             value = (attrs_map.get("content") or "").strip()
             if meta_name == "description" and value:
                 self.descriptions.append(value)
+            if meta_name == "robots" and value:
+                self.robots.append(value)
+            if meta_name.startswith("twitter:") and value:
+                self.twitter_fields.setdefault(meta_name, []).append(value)
             if meta_name == "twitter:card" and value:
                 self.twitter_cards.append(value)
             if meta_property.startswith("og:") and value:
@@ -161,7 +169,7 @@ def main() -> int:
 
         if not parser.favicons:
             errors.append(f"{relative}: missing favicon link.")
-        for property_name in ("og:title", "og:description", "og:url", "og:site_name"):
+        for property_name in ("og:title", "og:description", "og:url", "og:site_name", "og:image", "og:image:alt"):
             if len(parser.open_graph.get(property_name, [])) != 1:
                 errors.append(
                     f"{relative}: expected exactly one Open Graph {property_name} value, "
@@ -171,8 +179,19 @@ def main() -> int:
             errors.append(f"{relative}: og:title should match the page title.")
         if parser.open_graph.get("og:description") and parser.descriptions and parser.open_graph["og:description"][0] != parser.descriptions[0]:
             errors.append(f"{relative}: og:description should match the meta description.")
-        if len(parser.twitter_cards) != 1 or parser.twitter_cards[0] != "summary":
-            errors.append(f"{relative}: expected exactly one twitter:card set to 'summary'.")
+        if parser.twitter_cards != ["summary_large_image"]:
+            errors.append(f"{relative}: expected exactly one twitter:card set to 'summary_large_image'.")
+        for field in ("twitter:title", "twitter:description", "twitter:image", "twitter:image:alt"):
+            if len(parser.twitter_fields.get(field, [])) != 1:
+                errors.append(f"{relative}: missing or duplicate {field}.")
+        image_url = parser.open_graph.get("og:image", [""])[0]
+        if not image_url.startswith(SITE_ORIGIN + "/") or not (ROOT / urlsplit(image_url).path.lstrip("/")).is_file():
+            errors.append(f"{relative}: missing local Open Graph image.")
+        elif parser.twitter_fields.get("twitter:image") != [image_url]:
+            errors.append(f"{relative}: Twitter and Open Graph images must match.")
+        is_noindex = any("noindex" in value.lower().split(",")[0].strip() or "noindex" in value.lower().split() for value in parser.robots)
+        if is_noindex != (relative.as_posix() in NOINDEX_PAGES):
+            errors.append(f"{relative}: unexpected indexability directive.")
 
         duplicate_ids = sorted(value for value, count in Counter(parser.ids).items() if count > 1)
         if duplicate_ids:
@@ -200,8 +219,9 @@ def main() -> int:
             breadcrumb_html = ""
         else:
             breadcrumb_html = nav_match.group(1)
-        if len(re.findall(r"<li(?:\s|>)", breadcrumb_html)) != 3:
-            errors.append(f"{relative}: breadcrumb navigation must contain exactly three list items.")
+        expected_count = 2 if relative == "about.html" else 3
+        if len(re.findall(r"<li(?:\s|>)", breadcrumb_html)) != expected_count:
+            errors.append(f"{relative}: breadcrumb navigation has incorrect item count.")
         if '<li aria-current="page">' not in breadcrumb_html:
             errors.append(f"{relative}: current breadcrumb must identify the current page.")
         breadcrumb_blocks = []
@@ -216,8 +236,8 @@ def main() -> int:
             errors.append(f"{relative}: expected exactly one BreadcrumbList JSON-LD block, found {len(breadcrumb_blocks)}.")
         else:
             items = breadcrumb_blocks[0].get("itemListElement", [])
-            if len(items) != 3:
-                errors.append(f"{relative}: BreadcrumbList must contain exactly three items.")
+            if len(items) != expected_count:
+                errors.append(f"{relative}: BreadcrumbList has incorrect item count.")
             else:
                 expected_items = [
                     (1, "Home", SITE_ORIGIN + "/"),
@@ -233,6 +253,8 @@ def main() -> int:
                      } else "/#guides")),
                     (3, None, SITE_ORIGIN + ("/" + relative)),
                 ]
+                if relative == "about.html":
+                    expected_items = [expected_items[0], (2, "About GameAITools", SITE_ORIGIN + "/about.html")]
                 for item, (position, name, url) in zip(items, expected_items):
                     if item.get("@type") != "ListItem" or item.get("position") != position:
                         errors.append(f"{relative}: BreadcrumbList item {position} has an invalid type or position.")
@@ -288,7 +310,7 @@ def main() -> int:
                 if fragment not in target_parser.ids:
                     errors.append(f"{relative_source}: missing anchor in {raw_link!r}.")
 
-    # Ensure sitemap entries correspond to real pages and include every HTML page.
+    # Ensure sitemap entries correspond to real, indexable pages.
     if not SITEMAP_PATH.is_file():
         errors.append("Missing sitemap.xml.")
     else:
@@ -317,7 +339,9 @@ def main() -> int:
                     listed_pages.add(target)
             # GitHub Pages uses 404.html as an error response, not a search landing page.
             # Keep it out of the sitemap while validating its metadata and local links above.
-            not_sitemap_pages = {(ROOT / "404.html").resolve()}
+            not_sitemap_pages = {(ROOT / name).resolve() for name in NOINDEX_PAGES}
+            for path in listed_pages & not_sitemap_pages:
+                errors.append(f"{path.relative_to(ROOT)}: noindex page must be excluded from sitemap.xml.")
             if any(urlsplit(location).path.rstrip("/") == "/404.html" for location in locations):
                 errors.append("404.html must not be included in sitemap.xml.")
             for path in html_files:
