@@ -1,6 +1,6 @@
-# Advertising launch workflow
+# Advertising order workflow
 
-This is a request-first flow, not an instant checkout. The submission form uses the existing Formspree endpoint. Its package field has stable IDs:
+Customers submit product details, receive an order reference, then immediately continue to the selected hosted Revolut Pro checkout. Basic Listing does not require payment. Public checkout URLs are fixed-price reusable links intentionally shared for this purpose; they are not API credentials.
 
 | ID | Package | EUR |
 | --- | --- | --- |
@@ -13,13 +13,16 @@ This is a request-first flow, not an instant checkout. The submission form uses 
 | sponsored-article | Sponsored Article | 69 |
 | launch | Product Launch Package | 119 |
 
-1. Review the submitted website for relevance and verify contact details as needed.
-2. Confirm deliverables, dates, eligibility, applicable price/tax information and cancellation/refund conditions. Keep a record of the accepted request.
-3. For paid packages, send the matching Revolut Pro payment link privately from the owner's approved link list. Never put reusable checkout URLs into the public site or GitHub repository. The website does not take card details or automatically verify payments.
-4. Verify actual receipt in Revolut before publishing. A screenshot or email alone is not proof of receipt.
-5. For featured packages, reserve up to four concurrent homepage slots. Record the start date and exclusive end date (start + 7, 30 or 90 calendar days); the launch bundle includes 30 days. Remove paid placement on expiry unless a new campaign is booked. Never mark editorial recommendations as paid unless they are paid.
-6. Free submitted product links carry nofollow. Paid placements use sponsored links and visible disclosure.
+## Owner operations
 
-## Release gate
+1. Check all seven Revolut Pro links are reusable ("Accept multiple payments"), fixed-price, EUR, and not expired. Where available, make the custom order reference field required. Ask buyers to use the same email address in both steps.
+2. Formspree sends the request, selected package, amount and unique order reference with an unverified payment status. A form submission or screenshot is not evidence that a customer paid.
+3. Match payment in Revolut Pro by amount, package, buyer email and reference where available; record the actual transaction ID. If unclear, contact buyer before delivering. Never infer payment success from the browser, page return or a form field.
+4. Review the submitted website for relevance, accuracy, availability and campaign dates. For an eligible paid order, confirm receipt, deliverables and publication date by email.
+5. For rejected submissions or unavailable services, issue a full refund to the original payment through Revolut within five business days of the decision, and notify buyer. Confirm status in Revolut. Refunds are manual, not automated. Keep sufficient funds available; check whether processing fees are retained.
+6. For featured packages, reserve up to four concurrent homepage slots. Record start date and exclusive end date (start + 7, 30 or 90 calendar days); the launch bundle includes 30 days. Remove paid placement on expiry unless a new campaign is booked. Never mark editorial recommendations as paid unless they are paid.
+7. Free submitted product links carry nofollow. Paid placements use sponsored links and visible disclosure.
 
-The public site currently deploys with GitHub Pages. Before commercial launch, migrate to a host permitted for commercial use and verify the live custom domain, forms, privacy/merchant disclosures, applicable business/tax requirements, and payment/refund process. Do not merge this advertising branch into the live Pages deployment before that gate is resolved. No test payment is required to review the static pages.
+## Launch checks
+
+Verify merchant identification, business/tax documentation, applicable price and refund requirements, public checkout details, and intended payment link settings before accepting actual customer payments. Verify contact form delivery on the production origin; do not make test charges. This static website has no trusted payment webhook/API integration and cannot automatically verify or refund payments. Never store payment credentials in GitHub.
