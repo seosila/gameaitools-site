@@ -1,24 +1,86 @@
-# GameAITools.com
+<p align="center">
+  <a href="https://gameaitools.com/"><img src="assets/favicon.svg" width="92" alt="GameAITools logo"></a>
+</p>
 
-A practical, independent resource for discovering AI tools for game development.
+<h1 align="center">GameAITools</h1>
+<p align="center"><strong>Discover AI tools. Build better games.</strong></p>
+<p align="center">
+  <a href="https://gameaitools.com/">Visit website</a> ·
+  <a href="https://gameaitools.com/directory/">AI tools directory</a> ·
+  <a href="https://gameaitools.com/tools/">Free tools</a>
+</p>
 
-## Project status
+[![GameAITools website preview](assets/og-gameaitools.png)](https://gameaitools.com/)
 
-Cloudflare Pages is the target production host at https://gameaitools.com/. The current release includes a curated, searchable and filterable tools directory, category landing pages, practical editorial guides, and core informational pages. Development continues in reviewed pull requests.
+## About
 
-## Development
+GameAITools is an independent resource for indie developers, game studios, artists and designers exploring AI-assisted game development. It combines a curated directory of third-party tools, practical editorial guides, comparisons and original browser-based utilities.
 
-- Semantic HTML, responsive CSS, and lightweight JavaScript
-- Python-based static site generation (planned)
-- Cloudflare Pages direct deployment; GitHub Actions validates changes
+## Free tools
+
+| Tool | Purpose |
+| --- | --- |
+| [Game Name Generator](https://gameaitools.com/tools/game-name-generator/) | Generate inspiration for game titles |
+| [Pixel Art Maker](https://gameaitools.com/tools/pixel-art-maker/) | Create pixel art in the browser |
+| [Image to Pixel Art](https://gameaitools.com/tools/image-to-pixel-art/) | Convert images into pixel-style artwork |
+| [Sprite Sheet Maker](https://gameaitools.com/tools/sprite-sheet-maker/) | Assemble images into sprite sheets |
+| [Sprite Sheet Splitter](https://gameaitools.com/tools/sprite-sheet-splitter/) | Extract individual frames from a sheet |
+| [GIF to Sprite Sheet](https://gameaitools.com/tools/gif-to-sprite-sheet/) | Convert animated GIF frames to a sprite sheet |
+
+## Directory and editorial coverage
+
+Discover resources for 2D and 3D game art, animation, audio, coding, NPC dialogue, and indie development. Listings link to providers' official websites; capabilities and pricing may change.
+
+- [Directory](https://gameaitools.com/directory/)
+- [Comparisons](https://gameaitools.com/comparisons/)
+- [Submit a Tool](https://gameaitools.com/submit-tool/)
+- [Advertise](https://gameaitools.com/advertise/)
+
+Basic submissions are free and reviewed for relevance. Paid placements and sponsored articles are disclosed; payment does not guarantee editorial approval. Payments use hosted checkout, with manual order verification and refunds when appropriate.
+
+## Technology
+
+- Semantic HTML, responsive CSS and lightweight JavaScript.
+- Client-side utilities without account registration.
+- Cloudflare Pages static hosting; GitHub Actions validation.
+- Canonical metadata, structured data, sitemap, robots.txt and [llms.txt](https://gameaitools.com/llms.txt).
+
+## Local preview and checks
+
+Use a static server that supports directory and extensionless HTML routes. For example, with Node.js:
+
+```sh
+npx --yes serve .
+```
+
+Validation requires Python 3; submission tests require Node.js.
+
+```sh
+python scripts/validate_site.py
+node scripts/test_submission.cjs
+```
+
+## Repository structure
+
+| Path | Purpose |
+| --- | --- |
+| `directory/` | Curated third-party tool profiles |
+| `tools/` | Original interactive utilities |
+| `comparisons/` | Comparison and alternative guides |
+| `assets/` | Styles, scripts, brand and social assets |
+| `submit-tool/`, `advertise/` | Submission and sponsorship pages |
+| `scripts/` | Validation and submission tests |
+| `.github/workflows/` | Automated checks |
+| `docs/` | Operational documentation |
 
 ## Editorial principles
 
-- Verify tool capabilities and pricing against official sources before publishing.
-- Clearly distinguish tested findings from vendor claims.
-- Disclose affiliate and sponsored relationships.
-- Prioritize useful, original guidance over thin or mass-produced pages.
+- Review tool relevance and verify capabilities against official sources.
+- Distinguish provider claims from independently tested findings.
+- Clearly disclose sponsored and affiliate relationships.
+- Prioritize original, practical guidance.
+- Keep payment credentials and private customer information outside GitHub.
 
-## Local preview
+[Contact](https://gameaitools.com/contact.html) · [Sitemap](https://gameaitools.com/sitemap.xml) · [AI discovery index](https://gameaitools.com/llms.txt)
 
-Use a static server supporting extensionless HTML routes for local preview, or visit https://gameaitools.com/ for the live site.
+Public repository visibility does not grant an open-source license for the project's own code or assets.
