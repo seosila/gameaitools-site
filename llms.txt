@@ -1,0 +1,45 @@
+# GameAITools
+
+> Independent guide and directory of AI tools for game development, plus free browser-based utilities for game creators.
+
+Profiles describe documented product capabilities and limitations; they are not claims of hands-on testing unless explicitly stated. Paid promotion is disclosed. Free utilities run in the browser.
+
+## Start here
+
+- [GameAITools homepage](https://gameaitools.com/)
+- [Editorial approach and scope](https://gameaitools.com/about)
+- [AI game development tool directory](https://gameaitools.com/directory/)
+- [Free game development tools](https://gameaitools.com/tools/)
+- [Tool comparison guides](https://gameaitools.com/comparisons/)
+
+## Free browser-based utilities
+
+- [Sprite Sheet Maker](https://gameaitools.com/tools/sprite-sheet-maker/)
+- [Sprite Sheet Splitter](https://gameaitools.com/tools/sprite-sheet-splitter/)
+- [GIF to Sprite Sheet](https://gameaitools.com/tools/gif-to-sprite-sheet/)
+- [Image to Pixel Art](https://gameaitools.com/tools/image-to-pixel-art/)
+- [Pixel Art Maker](https://gameaitools.com/tools/pixel-art-maker/)
+- [Game Name Generator](https://gameaitools.com/tools/game-name-generator/)
+
+## Game development guides
+
+- [AI game coding tools](https://gameaitools.com/ai-game-coding-tools)
+- [AI 2D game art tools](https://gameaitools.com/ai-2d-game-art-tools)
+- [AI 3D game assets](https://gameaitools.com/ai-3d-game-assets)
+- [AI game audio tools](https://gameaitools.com/ai-game-audio-tools)
+- [AI game animation tools](https://gameaitools.com/ai-game-animation-tools)
+- [AI NPC platforms](https://gameaitools.com/ai-npc-tools-for-games)
+- [AI tools for indie game developers](https://gameaitools.com/ai-tools-for-indie-game-developers)
+- [AI 3D model generators](https://gameaitools.com/ai-3d-model-generators-for-games)
+- [AI NPC dialogue tools](https://gameaitools.com/ai-npc-dialogue-tools)
+
+## Comparisons
+
+- [Meshy AI alternatives](https://gameaitools.com/comparisons/meshy-ai-alternatives/)
+- [Meshy vs Tripo AI](https://gameaitools.com/comparisons/meshy-vs-tripo-ai/)
+- [AI game makers comparison](https://gameaitools.com/comparisons/best-ai-game-makers/)
+
+## Optional
+
+- [Submit an AI game development tool](https://gameaitools.com/submit-tool/)
+- [Advertising and listing packages](https://gameaitools.com/advertise/)
