@@ -154,7 +154,7 @@ def main() -> int:
         else:
             canonical = parser.canonicals[0]
             expected_path = relative.as_posix()
-            expected = SITE_ORIGIN + ("/" + expected_path.removesuffix("index.html") if expected_path.endswith("index.html") else "/" + expected_path)
+            expected = SITE_ORIGIN + ("/" + expected_path.removesuffix("index.html") if expected_path.endswith("index.html") else "/" + (expected_path if expected_path == "404.html" else expected_path.removesuffix(".html")))
             if canonical != expected:
                 errors.append(f"{relative}: canonical should be {expected!r}, got {canonical!r}.")
             if canonical in canonical_owners:
@@ -251,10 +251,10 @@ def main() -> int:
                         "ai-2d-game-art-tools.html", "ai-game-audio-tools.html",
                         "ai-game-animation-tools.html", "ai-npc-tools-for-games.html",
                      } else "/#guides")),
-                    (3, None, SITE_ORIGIN + ("/" + relative)),
+                    (3, None, SITE_ORIGIN + ("/" + relative.removesuffix(".html"))),
                 ]
                 if relative == "about.html":
-                    expected_items = [expected_items[0], (2, "About GameAITools", SITE_ORIGIN + "/about.html")]
+                    expected_items = [expected_items[0], (2, "About GameAITools", SITE_ORIGIN + "/about")]
                 if relative.startswith(("tools/", "directory/", "comparisons/")):
                     group = relative.split("/")[0]
                     label = {"tools": "Free tools", "directory": "AI directory", "comparisons": "Comparisons"}[group]
@@ -288,6 +288,8 @@ def main() -> int:
                     target = source.parent / unquote(parsed_url.path)
                 if target.is_dir():
                     target = target / "index.html"
+                elif not target.is_file() and target.with_suffix(".html").is_file():
+                    target = target.with_suffix(".html")
                 target = target.resolve()
                 try:
                     target.relative_to(ROOT.resolve())
@@ -339,6 +341,8 @@ def main() -> int:
                 target = (ROOT / relative_path).resolve()
                 if target.is_dir():
                     target = target / "index.html"
+                elif not target.is_file() and target.with_suffix(".html").is_file():
+                    target = target.with_suffix(".html")
                 if not target.is_file():
                     errors.append(f"sitemap.xml URL does not map to a file: {location!r}.")
                 elif target.suffix.lower() == ".html":
