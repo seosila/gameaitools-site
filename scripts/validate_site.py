@@ -206,7 +206,7 @@ def main() -> int:
     # Editorial pages use semantic visible breadcrumbs and matching BreadcrumbList data.
     for source, parser in parsed.items():
         relative = source.relative_to(ROOT).as_posix()
-        if relative not in BREADCRUMB_PAGES and not relative.startswith("tools/"):
+        if relative not in BREADCRUMB_PAGES and not relative.startswith(("tools/", "directory/", "comparisons/")):
             continue
         html = source.read_text(encoding="utf-8")
         nav_match = re.search(
@@ -219,7 +219,7 @@ def main() -> int:
             breadcrumb_html = ""
         else:
             breadcrumb_html = nav_match.group(1)
-        expected_count = 2 if relative in {"about.html", "tools/index.html"} else 3
+        expected_count = 2 if relative in {"about.html", "tools/index.html", "directory/index.html", "comparisons/index.html"} else 3
         if len(re.findall(r"<li(?:\s|>)", breadcrumb_html)) != expected_count:
             errors.append(f"{relative}: breadcrumb navigation has incorrect item count.")
         if '<li aria-current="page">' not in breadcrumb_html:
@@ -255,9 +255,11 @@ def main() -> int:
                 ]
                 if relative == "about.html":
                     expected_items = [expected_items[0], (2, "About GameAITools", SITE_ORIGIN + "/about.html")]
-                if relative.startswith("tools/"):
-                    expected_items = [(1, "Home", SITE_ORIGIN + "/"), (2, "Free tools", SITE_ORIGIN + "/tools/")]
-                    if relative != "tools/index.html":
+                if relative.startswith(("tools/", "directory/", "comparisons/")):
+                    group = relative.split("/")[0]
+                    label = {"tools": "Free tools", "directory": "AI directory", "comparisons": "Comparisons"}[group]
+                    expected_items = [(1, "Home", SITE_ORIGIN + "/"), (2, label, SITE_ORIGIN + "/" + group + "/")]
+                    if relative != group + "/index.html":
                         expected_items.append((3, None, SITE_ORIGIN + "/" + relative.removesuffix("index.html")))
                 for item, (position, name, url) in zip(items, expected_items):
                     if item.get("@type") != "ListItem" or item.get("position") != position:
