@@ -24,3 +24,10 @@
 .commercial-page .submission-consent input{margin-top:5px;flex-shrink:0;accent-color:var(--purple)}
 .commercial-page .contact-field textarea{min-height:84px}
 @media(max-width:750px){.commercial-page .price-grid{grid-template-columns:1fr}}
+
+.commercial-page .submission-guidelines-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.commercial-page .submission-guidelines-grid section{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:#f6f7f9}
+.commercial-page .submission-guidelines-grid h3{margin:0 0 12px}
+.commercial-page .submission-guidelines-grid ul{margin-bottom:0}
+.commercial-page .submission-jump{display:inline-block;background:var(--lime);color:var(--ink);font-weight:700;text-decoration:none;padding:11px 16px;border-radius:8px;margin-bottom:8px}
+@media(max-width:680px){.commercial-page .submission-guidelines-grid{grid-template-columns:1fr}}
