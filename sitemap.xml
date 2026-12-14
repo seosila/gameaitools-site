@@ -1,18 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gameaitools.com/</loc></url>
+  <url><loc>https://gameaitools.com/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://gameaitools.com/about.html</loc></url>
-  <url><loc>https://gameaitools.com/contact.html</loc></url>
-  <url><loc>https://gameaitools.com/privacy.html</loc></url>
-  <url><loc>https://gameaitools.com/terms.html</loc></url>
-  <url><loc>https://gameaitools.com/affiliate-disclosure.html</loc></url>
   <url><loc>https://gameaitools.com/ai-tools-for-indie-game-developers.html</loc></url>
   <url><loc>https://gameaitools.com/ai-3d-model-generators-for-games.html</loc></url>
-  <url><loc>https://gameaitools.com/ai-npc-dialogue-tools.html</loc></url>
+  <url><loc>https://gameaitools.com/ai-npc-dialogue-tools.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://gameaitools.com/ai-game-coding-tools.html</loc></url>
   <url><loc>https://gameaitools.com/ai-3d-game-assets.html</loc></url>
   <url><loc>https://gameaitools.com/ai-2d-game-art-tools.html</loc></url>
   <url><loc>https://gameaitools.com/ai-game-audio-tools.html</loc></url>
   <url><loc>https://gameaitools.com/ai-game-animation-tools.html</loc></url>
-  <url><loc>https://gameaitools.com/ai-npc-tools-for-games.html</loc></url>
+  <url><loc>https://gameaitools.com/ai-npc-tools-for-games.html</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>
