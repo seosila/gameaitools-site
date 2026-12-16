@@ -21,6 +21,12 @@ Profiles describe documented product capabilities and limitations; they are not 
 - [Pixel Art Maker](https://gameaitools.com/tools/pixel-art-maker/)
 - [Game Name Generator](https://gameaitools.com/tools/game-name-generator/)
 
+- [Sprite Sheet to GIF](https://gameaitools.com/tools/sprite-sheet-to-gif/)
+- [Pixel Art Upscaler](https://gameaitools.com/tools/pixel-art-upscaler/)
+- [Color Palette Extractor](https://gameaitools.com/tools/color-palette-extractor/)
+- [Sprite Palette Swap](https://gameaitools.com/tools/sprite-palette-swap/)
+- [Sprite Outline Generator](https://gameaitools.com/tools/sprite-outline-generator/)
+
 ## Game development guides
 
 - [AI game coding tools](https://gameaitools.com/ai-game-coding-tools)

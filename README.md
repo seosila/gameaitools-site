@@ -25,6 +25,11 @@ GameAITools is an independent resource for indie developers, game studios, artis
 | [Image to Pixel Art](https://gameaitools.com/tools/image-to-pixel-art/) | Convert images into pixel-style artwork |
 | [Sprite Sheet Maker](https://gameaitools.com/tools/sprite-sheet-maker/) | Assemble images into sprite sheets |
 | [Sprite Sheet Splitter](https://gameaitools.com/tools/sprite-sheet-splitter/) | Extract individual frames from a sheet |
+| [Sprite Sheet to GIF](https://gameaitools.com/tools/sprite-sheet-to-gif/) | Animate sprite sheets as GIFs |
+| [Pixel Art Upscaler](https://gameaitools.com/tools/pixel-art-upscaler/) | Enlarge pixel art without smoothing |
+| [Color Palette Extractor](https://gameaitools.com/tools/color-palette-extractor/) | Extract and export image colors |
+| [Sprite Palette Swap](https://gameaitools.com/tools/sprite-palette-swap/) | Replace exact sprite colors |
+| [Sprite Outline Generator](https://gameaitools.com/tools/sprite-outline-generator/) | Add pixel outlines to sprites |
 | [GIF to Sprite Sheet](https://gameaitools.com/tools/gif-to-sprite-sheet/) | Convert animated GIF frames to a sprite sheet |
 
 ## Directory and editorial coverage
@@ -84,3 +89,4 @@ node scripts/test_submission.cjs
 [Contact](https://gameaitools.com/contact.html) · [Sitemap](https://gameaitools.com/sitemap.xml) · [AI discovery index](https://gameaitools.com/llms.txt)
 
 Public repository visibility does not grant an open-source license for the project's own code or assets.
+

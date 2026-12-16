@@ -1,0 +1,10 @@
+.sprite-workflow .free-preview canvas{width:auto;min-width:0;max-width:100%;max-height:420px;image-rendering:pixelated}
+.sprite-workflow .sw-small canvas{width:min(100%,240px)}
+.sprite-workflow .sw-swatches{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.sprite-workflow .sw-color{display:grid;gap:3px;justify-items:center;font:11px var(--mono);color:var(--ink);border:1px solid var(--line);padding:5px;border-radius:6px;background:#fff}
+.sprite-workflow .sw-color input{width:64px;height:40px;padding:2px;cursor:pointer}
+.sprite-workflow .sw-color button{width:64px;height:36px;border:1px solid #87909b;border-radius:4px;cursor:pointer}
+.sprite-workflow textarea{width:100%;min-height:84px;border:1px solid #cbd2dd;border-radius:8px;padding:10px;font:13px var(--mono);color:var(--ink);background:#fff}
+.sprite-workflow .sw-rules{list-style:none;padding:0!important;margin:10px 0}
+.sprite-workflow .sw-rules li{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:5px 0;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font:13px var(--mono)}
+.sprite-workflow .sw-rules .free-btn{padding:5px 10px}
