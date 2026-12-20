@@ -39,6 +39,12 @@ Profiles describe documented product capabilities and limitations; they are not 
 - [AI 3D model generators](https://gameaitools.com/ai-3d-model-generators-for-games)
 - [AI NPC dialogue tools](https://gameaitools.com/ai-npc-dialogue-tools)
 
+## Selected tool profiles
+
+- [SAM 3D](https://gameaitools.com/directory/sam-3d/) — Reconstruct 3D props, objects and human shapes from a single reference image for game-asset prototyping.
+- [Seed Audio](https://gameaitools.com/directory/seed-audio/) — Generate character voice lines, narration and localized game dialogue using browser-based AI text-to-speech.
+- [Zoer](https://gameaitools.com/directory/zoer/) — Build database-backed player portals, score dashboards and companion web apps around a browser game.
+
 ## Comparisons
 
 - [Meshy AI alternatives](https://gameaitools.com/comparisons/meshy-ai-alternatives/)

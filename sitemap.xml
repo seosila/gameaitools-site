@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://gameaitools.com/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://gameaitools.com/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://gameaitools.com/about</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://gameaitools.com/ai-tools-for-indie-game-developers</loc></url>
-  <url><loc>https://gameaitools.com/ai-3d-model-generators-for-games</loc></url>
+  <url><loc>https://gameaitools.com/ai-3d-model-generators-for-games</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://gameaitools.com/ai-npc-dialogue-tools</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://gameaitools.com/ai-game-coding-tools</loc></url>
-  <url><loc>https://gameaitools.com/ai-3d-game-assets</loc></url>
+  <url><loc>https://gameaitools.com/ai-game-coding-tools</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://gameaitools.com/ai-3d-game-assets</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://gameaitools.com/ai-2d-game-art-tools</loc></url>
-  <url><loc>https://gameaitools.com/ai-game-audio-tools</loc></url>
+  <url><loc>https://gameaitools.com/ai-game-audio-tools</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://gameaitools.com/ai-game-animation-tools</loc></url>
   <url><loc>https://gameaitools.com/ai-npc-tools-for-games</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://gameaitools.com/tools/</loc><lastmod>2026-12-14</lastmod></url>
@@ -41,7 +41,7 @@
   <url><loc>https://gameaitools.com/comparisons/meshy-ai-alternatives/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://gameaitools.com/comparisons/meshy-vs-tripo-ai/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://gameaitools.com/comparisons/best-ai-game-makers/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://gameaitools.com/directory/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://gameaitools.com/directory/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://gameaitools.com/comparisons/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://gameaitools.com/submit-tool/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://gameaitools.com/advertise/</loc><lastmod>2026-12-14</lastmod></url>
@@ -50,4 +50,7 @@
   <url><loc>https://gameaitools.com/tools/color-palette-extractor/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://gameaitools.com/tools/sprite-palette-swap/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://gameaitools.com/tools/sprite-outline-generator/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://gameaitools.com/directory/sam-3d/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://gameaitools.com/directory/seed-audio/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://gameaitools.com/directory/zoer/</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>
