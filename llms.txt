@@ -45,6 +45,8 @@ Profiles describe documented product capabilities and limitations; they are not 
 - [Seed Audio](https://gameaitools.com/directory/seed-audio/) — Generate character voice lines, narration and localized game dialogue using browser-based AI text-to-speech.
 - [Zoer](https://gameaitools.com/directory/zoer/) — Build database-backed player portals, score dashboards and companion web apps around a browser game.
 
+- [ThumbSpawn](https://gameaitools.com/directory/thumbspawn/) — Inspect Roblox game thumbnails at 160px mobile size, check contrast and safe zones, and generate matching thumbnail and icon artwork.
+
 ## Comparisons
 
 - [Meshy AI alternatives](https://gameaitools.com/comparisons/meshy-ai-alternatives/)
