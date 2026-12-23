@@ -9,7 +9,7 @@ function fake(plan, responseOk, valid=true) {
   const els = Object.fromEntries(['tool-submission-form','package','contact-status','order-summary','checkout-panel','checkout-link','business-consent','checkout-details','checkout-reference'].map(x=>[x,elem()]));
   const form=els['tool-submission-form'], select=els.package, button=elem(), businessField=elem();
   const values=Object.fromEntries(['_gotcha','order_reference','amount_eur','payment_status'].map(x=>[x,{value:''}]));
-  form.hidden=false; form.elements=values; form.child=button; form.action='https://formspree.io/f/xvkzljde'; form.reportValidity=()=>valid; form.reset=()=>{select.value='basic'; for(const v of Object.values(values)) v.value=''};
+  form.hidden=false; form.elements=values; form.child=button; form.action='https://gameaitools.com/api/forms/en/submit'; form.reportValidity=()=>valid; form.reset=()=>{select.value='basic'; for(const v of Object.values(values)) v.value=''};
   els['business-consent'].child=businessField; select.value='basic'; Object.defineProperty(select,'selectedOptions',{get(){return [{textContent:select.value}]}});
   let sent=[];
   const ctx={document:{getElementById:x=>els[x],createElement:elem},location:{search:'?plan='+plan},URLSearchParams,crypto,FormData:class{constructor(f){this.data=Object.fromEntries(Object.entries(f.elements).map(([k,v])=>[k,v.value]));this.data.package=select.value;}},fetch:async(url,opt)=>{sent.push({url,...opt.body.data});return {ok:responseOk}}};

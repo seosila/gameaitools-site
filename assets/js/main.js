@@ -116,7 +116,6 @@
         status.dataset.state = "error";
         return;
       }
-      if (contactForm.elements._gotcha?.value) return;
       submit.disabled = true;
       status.textContent = "Sending your message…";
       status.dataset.state = "";

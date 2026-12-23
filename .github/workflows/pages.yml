@@ -1,7 +1,7 @@
 name: Validate GameAITools for Cloudflare Pages
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "feature/cloudflare-native-forms"]
   pull_request:
     branches: ["main"]
   workflow_dispatch:
@@ -12,4 +12,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
       - run: python scripts/validate_site.py
+      - run: node scripts/test_submission.cjs
+      - run: node --test scripts/test_forms.mjs

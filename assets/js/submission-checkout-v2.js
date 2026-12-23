@@ -67,7 +67,7 @@
   update();
   form.addEventListener("submit", async event => {
     event.preventDefault();
-    if (sending || form.elements._gotcha.value || !form.reportValidity()) return;
+    if (sending || !form.reportValidity()) return;
     const plan = plans[select.value];
     if (!plan) return;
     const paid = plan.amount_eur > 0;
@@ -85,7 +85,7 @@
     try {
       const response = await fetch(form.action, {method: "POST", body: data, headers: {Accept: "application/json"}});
       if (!response.ok) throw new Error("Submission failed");
-      // Only offer the corresponding checkout after Formspree has accepted the submission.
+      // Only offer the corresponding checkout after our form service has accepted the submission.
       if (paid) {
         document.getElementById("checkout-details").textContent = label;
         document.getElementById("checkout-reference").textContent = reference;
