@@ -1,0 +1,23 @@
+# GameAITools — new tool profile template
+
+Use the current `directory/thumbspawn/index.html` structure and the December 2026 batch as implementation references. Maintain site header, footer, CSS and navigation. Do not invent functionality, scores, hands-on tests, reviews, licensing or prices.
+
+## Intake and editorial checklist
+
+- Verify product identity, official site, actual gaming relevance, actual functionality, export formats, package and any duplicate listings using official sources. Reject irrelevant or unsuitable tools; request information if unclear. Keep submission contacts private.
+- Free Basic Listing: external provider links use `rel="noopener noreferrer nofollow"`. Paid listings and promotions follow [advertising operations](advertising-operations.md), including sponsorship disclosure and link attributes. Do not change payment links.
+- Always use an original official logo or official brand icon from the provider, not generated or generic substitutes. Store locally under `assets/brands/`, preserve proportions, meaningful alt, avoid layout shifts, record source. If only an official favicon is available, label it as an official brand mark rather than a full logo.
+- Profile order: category, original brand mark, descriptive H1, lead, research/update date; breadcrumbs; research-not-tested disclosure; what it is; key capabilities; pricing/free credits and licensing (monthly and annual when verified, currency, recurring versus one-time); limitations; practical original evaluation workflow; audience; related profiles and appropriate workflow guides; official sources; directory CTA.
+- Distinct title and meta description; exact canonical, Open Graph and Twitter metadata; WebPage/SoftwareApplication and BreadcrumbList JSON-LD; no invented review or rating schema.
+- Add the profile to relevant homepage filter/card (including original brand mark), directory category, ItemList schema and count on both pages, appropriate guide(s), sitemap and llms.txt. Preserve other URLs and internal links.
+- Validate Python site checks and submission tests; verify rendered desktop/mobile profile, image and links, sitemap and live HTTP response after Cloudflare production deployment.
+- After live verification, email submitted contact with their live profile link. A brief, optional invitation to a sponsored article or Featured Tool may be included with the site's own Advertise link; respect explicit basic-only or no-promotion requests. Never announce publication before checking the live page.
+
+## Original brand asset sources — December 2026
+
+- `spritesheetgen.svg`: https://spritesheetgen.com/favicon.svg
+- `quady3d-ai.ico`: https://quady3d.com/favicon.ico
+- `audjust.png`: https://audjust.ai/icons/audjust-favicon-96.png
+- `ludoitte-creator-studio.svg`: https://ludoitte.com/assets/ludoitte-logo-horizontal-dark.svg
+- `lora-ai.png`: https://loraai.me/favicon-32x32.png
+- `bloxgfx.webp`: https://bloxgfx.com/logo.webp

@@ -47,6 +47,13 @@ Profiles describe documented product capabilities and limitations; they are not 
 
 - [ThumbSpawn](https://gameaitools.com/directory/thumbspawn/) — Inspect Roblox game thumbnails at 160px mobile size, check contrast and safe zones, and generate matching thumbnail and icon artwork.
 
+- [SpriteSheetGen](https://gameaitools.com/directory/spritesheetgen/) — Generate original character animation sheets, align frames and export PNG atlases with engine-friendly metadata.
+- [Quady3D AI](https://gameaitools.com/directory/quady3d-ai/) — Create and refine 3D props from text, images or sketches, with model-dependent export formats.
+- [Audjust](https://gameaitools.com/directory/audjust/) — Generate synchronized sound effects from short video clips and inspect exported audio before use in games.
+- [Ludoitte Creator Studio](https://gameaitools.com/directory/ludoitte-creator-studio/) — Design an original Roblox gathering-game prototype, preview it in 3D and export a Roblox Studio project.
+- [LoRA AI](https://gameaitools.com/directory/lora-ai/) — Train a character LoRA using authorized references and generate visual variations for game-art development.
+- [BloxGFX](https://gameaitools.com/directory/bloxgfx/) — Generate original Roblox promotional thumbnails, icons and badges with credit-based image tools.
+
 ## Comparisons
 
 - [Meshy AI alternatives](https://gameaitools.com/comparisons/meshy-ai-alternatives/)
