@@ -80,6 +80,8 @@ node scripts/test_submission.cjs
 
 ## Editorial principles
 
+For every new directory profile, follow the [new tool profile template and publication checklist](docs/new-tool-profile-template.md).
+
 - Review tool relevance and verify capabilities against official sources.
 - Distinguish provider claims from independently tested findings.
 - Clearly disclose sponsored and affiliate relationships.
