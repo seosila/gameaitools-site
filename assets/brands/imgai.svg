@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="ImgAI">
+  <defs>
+    <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7828"/>
+      <stop offset="0.55" stop-color="#FF4900"/>
+      <stop offset="1" stop-color="#E63A00"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.32"/>
+      <stop offset="0.35" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="118" fill="url(#flame)"/>
+  <rect width="512" height="512" rx="118" fill="url(#sheen)"/>
+  <!-- ?? iM ??:?? i(??) + ?? M,-8� ?????,?????????? -->
+  <g transform="translate(-8 0) translate(256 256) skewX(-8) translate(-256 -256)">
+    <circle cx="140" cy="172" r="31" fill="#ffffff"/>
+    <g stroke="#ffffff" stroke-width="52" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M140 250 V340"/>
+      <path d="M222 340 V180 L306 296 L390 180 V340"/>
+    </g>
+  </g>
+</svg>
+
