@@ -41,35 +41,35 @@ Profiles describe documented product capabilities and limitations; they are not 
 
 ## Selected tool profiles
 
-- [SAM 3D](https://gameaitools.com/directory/sam-3d/) - Reconstruct 3D props, objects and human shapes from a single reference image for game-asset prototyping.
-- [Seed Audio](https://gameaitools.com/directory/seed-audio/) - Generate character voice lines, narration and localized game dialogue using browser-based AI text-to-speech.
-- [Zoer](https://gameaitools.com/directory/zoer/) - Build database-backed player portals, score dashboards and companion web apps around a browser game.
+- [SAM 3D](https://gameaitools.com/directory/sam-3d/) — Reconstruct 3D props, objects and human shapes from a single reference image for game-asset prototyping.
+- [Seed Audio](https://gameaitools.com/directory/seed-audio/) — Generate character voice lines, narration and localized game dialogue using browser-based AI text-to-speech.
+- [Zoer](https://gameaitools.com/directory/zoer/) — Build database-backed player portals, score dashboards and companion web apps around a browser game.
 
-- [ThumbSpawn](https://gameaitools.com/directory/thumbspawn/) - Inspect Roblox game thumbnails at 160px mobile size, check contrast and safe zones, and generate matching thumbnail and icon artwork.
+- [ThumbSpawn](https://gameaitools.com/directory/thumbspawn/) — Inspect Roblox game thumbnails at 160px mobile size, check contrast and safe zones, and generate matching thumbnail and icon artwork.
 
-- [SpriteSheetGen](https://gameaitools.com/directory/spritesheetgen/) - Generate original character animation sheets, align frames and export PNG atlases with engine-friendly metadata.
-- [Quady3D AI](https://gameaitools.com/directory/quady3d-ai/) - Create and refine 3D props from text, images or sketches, with model-dependent export formats.
-- [Audjust](https://gameaitools.com/directory/audjust/) - Generate synchronized sound effects from short video clips and inspect exported audio before use in games.
-- [Ludoitte Creator Studio](https://gameaitools.com/directory/ludoitte-creator-studio/) - Design an original Roblox gathering-game prototype, preview it in 3D and export a Roblox Studio project.
-- [LoRA AI](https://gameaitools.com/directory/lora-ai/) - Train a character LoRA using authorized references and generate visual variations for game-art development.
-- [BloxGFX](https://gameaitools.com/directory/bloxgfx/) - Generate original Roblox promotional thumbnails, icons and badges with credit-based image tools.
+- [SpriteSheetGen](https://gameaitools.com/directory/spritesheetgen/) — Generate original character animation sheets, align frames and export PNG atlases with engine-friendly metadata.
+- [Quady3D AI](https://gameaitools.com/directory/quady3d-ai/) — Create and refine 3D props from text, images or sketches, with model-dependent export formats.
+- [Audjust](https://gameaitools.com/directory/audjust/) — Generate synchronized sound effects from short video clips and inspect exported audio before use in games.
+- [Ludoitte Creator Studio](https://gameaitools.com/directory/ludoitte-creator-studio/) — Design an original Roblox gathering-game prototype, preview it in 3D and export a Roblox Studio project.
+- [LoRA AI](https://gameaitools.com/directory/lora-ai/) — Train a character LoRA using authorized references and generate visual variations for game-art development.
+- [BloxGFX](https://gameaitools.com/directory/bloxgfx/) — Generate original Roblox promotional thumbnails, icons and badges with credit-based image tools.
 
-- [Image2Image](https://gameaitools.com/directory/image2image/) - Refine original game artwork with reference-based editing and prompt-guided visual variations.
-- [Mopan](https://gameaitools.com/directory/mopan/) - Turn an original idea or drawing into a playable browser game, then iterate and share it.
-- [Omni Video](https://gameaitools.com/directory/omni-video/) - Create draft cinematic clips from text and concept images for game trailers and storyboards.
-- [Free SVG Animation Generator](https://gameaitools.com/directory/free-svg-animation-generator/) - Create and animate scalable vector artwork for browser-game interfaces and HUD prototypes.
-- [RMBG Noise](https://gameaitools.com/directory/rmbg-noise/) - Clean recorded dialogue and voiceover drafts using browser-based noise reduction.
-- [Free PNG Maker Online](https://gameaitools.com/directory/free-png-maker-online/) - Create transparent PNG cutouts and convert images for 2D game asset preparation.
-- [MeshJolt](https://gameaitools.com/directory/meshjolt/) - Prototype Roblox accessories and game meshes with concept and export workflows.
-- [AI Image Animator](https://gameaitools.com/directory/ai-image-animator/) - Animate original still artwork into short motion concepts and promotional clips.
-- [MotifDeck](https://gameaitools.com/directory/motifdeck/) - Create and review character motion, then choose frames and timing for a sprite sheet.
-- [Any3D](https://gameaitools.com/directory/any3d/) - Inspect, convert and generate 3D models in a browser before preparing them for a game engine.
-- [imgs-ai](https://gameaitools.com/directory/imgs-ai/) - Explore original game environments and art direction with AI-generated concept illustrations.
-- [SpriteSheetMaker.io](https://gameaitools.com/directory/spritesheetmaker-io/) - Generate original multi-frame sprite concepts and assemble or inspect sprite sheets with browser utilities.
-- [OVOV AI](https://gameaitools.com/directory/ovov-ai/) - Prototype original placeholder audio, dialogue and storyboard clips in a browser.
-- [WeFork AI](https://gameaitools.com/directory/wefork-ai/) - Prompt an original playable game and iterate with browser-based playtesting.
-- [ImgAI](https://gameaitools.com/directory/imgai/) - Explore original static character poses and art direction before preparing production sprites.
-- [Sauravel](https://gameaitools.com/directory/sauravel/) - Discover and shape game sound effects, with optional agent-assisted integration and attribution tracking.
+- [Image2Image](https://gameaitools.com/directory/image2image/) — Refine original game artwork with reference-based editing and prompt-guided visual variations.
+- [Mopan](https://gameaitools.com/directory/mopan/) — Turn an original idea or drawing into a playable browser game, then iterate and share it.
+- [Omni Video](https://gameaitools.com/directory/omni-video/) — Create draft cinematic clips from text and concept images for game trailers and storyboards.
+- [Free SVG Animation Generator](https://gameaitools.com/directory/free-svg-animation-generator/) — Create and animate scalable vector artwork for browser-game interfaces and HUD prototypes.
+- [RMBG Noise](https://gameaitools.com/directory/rmbg-noise/) — Clean recorded dialogue and voiceover drafts using browser-based noise reduction.
+- [Free PNG Maker Online](https://gameaitools.com/directory/free-png-maker-online/) — Create transparent PNG cutouts and convert images for 2D game asset preparation.
+- [MeshJolt](https://gameaitools.com/directory/meshjolt/) — Prototype Roblox accessories and game meshes with concept and export workflows.
+- [AI Image Animator](https://gameaitools.com/directory/ai-image-animator/) — Animate original still artwork into short motion concepts and promotional clips.
+- [MotifDeck](https://gameaitools.com/directory/motifdeck/) — Create and review character motion, then choose frames and timing for a sprite sheet.
+- [Any3D](https://gameaitools.com/directory/any3d/) — Inspect, convert and generate 3D models in a browser before preparing them for a game engine.
+- [imgs-ai](https://gameaitools.com/directory/imgs-ai/) — Explore original game environments and art direction with AI-generated concept illustrations.
+- [SpriteSheetMaker.io](https://gameaitools.com/directory/spritesheetmaker-io/) — Generate original multi-frame sprite concepts and assemble or inspect sprite sheets with browser utilities.
+- [OVOV AI](https://gameaitools.com/directory/ovov-ai/) — Prototype original placeholder audio, dialogue and storyboard clips in a browser.
+- [WeFork AI](https://gameaitools.com/directory/wefork-ai/) — Prompt an original playable game and iterate with browser-based playtesting.
+- [ImgAI](https://gameaitools.com/directory/imgai/) — Explore original static character poses and art direction before preparing production sprites.
+- [Sauravel](https://gameaitools.com/directory/sauravel/) — Discover and shape game sound effects, with optional agent-assisted integration and attribution tracking.
 
 ## Comparisons
 
@@ -81,4 +81,3 @@ Profiles describe documented product capabilities and limitations; they are not 
 
 - [Submit an AI game development tool](https://gameaitools.com/submit-tool/)
 - [Advertising and listing packages](https://gameaitools.com/advertise/)
-

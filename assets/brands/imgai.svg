@@ -12,7 +12,7 @@
   </defs>
   <rect width="512" height="512" rx="118" fill="url(#flame)"/>
   <rect width="512" height="512" rx="118" fill="url(#sheen)"/>
-  <!-- ?? iM ??:?? i(??) + ?? M,-8� ?????,?????????? -->
+  <!-- 自绘 iM 字标:小写 i(圆点) + 大写 M,-8° 斜切造动势,圆头笔画呼应圆角方块 -->
   <g transform="translate(-8 0) translate(256 256) skewX(-8) translate(-256 -256)">
     <circle cx="140" cy="172" r="31" fill="#ffffff"/>
     <g stroke="#ffffff" stroke-width="52" stroke-linecap="round" stroke-linejoin="round" fill="none">
@@ -21,4 +21,3 @@
     </g>
   </g>
 </svg>
-

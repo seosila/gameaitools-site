@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" fill="none" role="img" aria-label="WeFork Favicon">
-  <title>WeFork - Group 05 Optically Simplified Favicon (16px/32px)</title>
+  <title>WeFork — Group 05 Optically Simplified Favicon (16px/32px)</title>
   <!-- Warm Obsidian (#191513) Apple G2-style squircle backing for crisp legibility on both light & dark browser tabs -->
   <rect x="0.5" y="0.5" width="31" height="31" rx="8" fill="#191513" />
   <!-- Optically boldened Electric Lime (#B7E35A) Fork-Sprite silhouette tuned for 16px rasterization -->
@@ -44,4 +44,3 @@
     fill="none"
   />
 </svg>
-

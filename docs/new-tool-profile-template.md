@@ -1,4 +1,4 @@
-# GameAITools - new tool profile template
+# GameAITools — new tool profile template
 
 Use the current `directory/thumbspawn/index.html` structure and the December 2026 batch as implementation references. Maintain site header, footer, CSS and navigation. Do not invent functionality, scores, hands-on tests, reviews, licensing or prices.
 
@@ -14,7 +14,7 @@ Use the current `directory/thumbspawn/index.html` structure and the December 202
 - Validate Python site checks and submission tests; verify rendered desktop/mobile profile, image and links, sitemap and live HTTP response after Cloudflare production deployment.
 - After live verification, email submitted contact with their live profile link. A brief, optional invitation to a sponsored article or Featured Tool may be included with the site's own Advertise link; respect explicit basic-only or no-promotion requests. Never announce publication before checking the live page.
 
-## Original brand asset sources - December 2026
+## Original brand asset sources — December 2026
 
 - `spritesheetgen.svg`: https://spritesheetgen.com/favicon.svg
 - `quady3d-ai.ico`: https://quady3d.com/favicon.ico
@@ -39,4 +39,3 @@ Use the current `directory/thumbspawn/index.html` structure and the December 202
 - `wefork-ai.svg`: https://wefork.ai/favicon.svg
 - `imgai.svg`: https://imgai.ai/imgs/brand-mark.svg
 - `sauravel.png`: https://sauravel.com/touch-icon-180.png?v=2
-
