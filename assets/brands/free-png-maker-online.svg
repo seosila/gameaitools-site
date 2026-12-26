@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PNG Maker">
+  <defs>
+    <linearGradient id="tile" x2="1" y2="1"><stop stop-color="#26372a"/><stop offset="1" stop-color="#111b15"/></linearGradient>
+    <pattern id="transparency" width="12" height="12" patternUnits="userSpaceOnUse"><path fill="#e9eee2" d="M0 0h12v12H0z"/><path fill="#cbd5bd" d="M0 0h6v6H0zm6 6h6v6H6z"/></pattern>
+    <clipPath id="photo"><rect x="12" y="16" width="39" height="36" rx="8"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="16" fill="url(#tile)" stroke="#3e5140" stroke-width="1.5"/>
+  <rect x="12" y="16" width="39" height="36" rx="8" fill="url(#transparency)"/>
+  <g clip-path="url(#photo)"><path d="m12 47 13-18a3 3 0 0 1 5 0l9 12 6-7 9 13v8H12Z" fill="#253a29"/><path d="m12 47 13-18a3 3 0 0 1 5 0l9 12" fill="none" stroke="#d9f85b" stroke-width="3" stroke-linejoin="round"/></g>
+  <circle cx="21" cy="24" r="3" fill="#253a29"/>
+  <rect x="12" y="16" width="39" height="36" rx="8" fill="none" stroke="#f6faec" stroke-width="2"/>
+  <path d="m49 8 2.5 7.5L59 18l-7.5 2.5L49 28l-2.5-7.5L39 18l7.5-2.5Z" fill="#d9f85b" stroke="#17231b" stroke-width="2" stroke-linejoin="round"/>
+</svg>
+
