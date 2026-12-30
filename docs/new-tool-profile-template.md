@@ -12,7 +12,29 @@ Use the current `directory/thumbspawn/index.html` structure and the December 202
 - Distinct title and meta description; exact canonical, Open Graph and Twitter metadata; WebPage/SoftwareApplication and BreadcrumbList JSON-LD; no invented review or rating schema.
 - Add the profile to relevant homepage filter/card (including original brand mark), directory category, ItemList schema and count on both pages, appropriate guide(s), sitemap and llms.txt. Preserve other URLs and internal links.
 - Validate Python site checks and submission tests; verify rendered desktop/mobile profile, image and links, sitemap and live HTTP response after Cloudflare production deployment.
-- After live verification, email submitted contact with their live profile link. A brief, optional invitation to a sponsored article or Featured Tool may be included with the site's own Advertise link; respect explicit basic-only or no-promotion requests. Never announce publication before checking the live page.
+- After live verification, **always send one publication-confirmation email** to the submitted contact with the exact public canonical URL of their newly published tool profile. Never announce publication before checking that page is live. Do not send duplicate confirmations.
+- In that same email, include a brief, friendly, non-pushy invitation to an optional Featured Tool placement or Sponsored Article (or both), using the site's current public Advertise page. Make it clear that the free Basic Listing remains published independently of any paid promotion. Do not imply payment is required, promise results, create artificial urgency, invent prices, or send a separate unsolicited promotional follow-up. Respect explicit requests not to receive promotions; simply choosing the Basic Listing does not count as an opt-out.
+- For every rejected submission, email the submitted contact with a courteous, specific, evidence-based explanation of why it does not meet the directory's criteria. If material information is missing or unclear, request targeted clarification instead of issuing a premature rejection. Check existing correspondence before sending to avoid duplicates; keep pending cases under review until resolved.
+- Complete the intake workflow only after recording the publication, rejection or clarification email as sent (or recording a concrete reason why it could not be sent).
+
+## Publication confirmation email — English example
+
+**Subject:** [Tool name] is now live on GameAITools!
+
+Hi [Name],
+
+Thank you for submitting [Tool name] to GameAITools. Your [listing type] is now live:
+
+[Exact verified public profile URL]
+
+If you would ever like to give your tool additional visibility, we also offer optional Featured Tool placements and sponsored articles. You can find the details on our [Advertise page]. Your free Basic Listing remains published either way.
+
+If any information on the profile needs updating, feel free to let us know.
+
+Best regards,  
+GameAITools Team
+
+Adapt the invitation to the recipient and their actual listing package, linking the live Advertise page. Keep it short and omit it if the contact explicitly opts out of promotions.
 
 ## Original brand asset sources — December 2026
 
