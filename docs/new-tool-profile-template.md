@@ -39,3 +39,12 @@ Use the current `directory/thumbspawn/index.html` structure and the December 202
 - `wefork-ai.svg`: https://wefork.ai/favicon.svg
 - `imgai.svg`: https://imgai.ai/imgs/brand-mark.svg
 - `sauravel.png`: https://sauravel.com/touch-icon-180.png?v=2
+
+- `framesprite.ico`: https://www.framesprite.com/favicon.ico?603d046c9a6fdfbb
+- `forgegui.svg`: https://forgegui.im/x8vd/icon.49596c406c.svg
+- `buildyourgame.svg`: https://www.buildyourgame.ai/app-mark.svg?v=bloxy-2
+- `spriterun.svg`: https://spriterun.com/jq49/icon.cb5c22663d.svg
+- `auteo.ico`: https://auteo.ai/favicon.ico?favicon.0mvgywid2wwo_.ico
+- `imagera.svg`: https://imagera.ai/favicon.svg
+- `cliptalk-backstory.ico`: https://www.cliptalk.pro/favicon.ico
+- `creatide-ai.png`: https://creatide.ai/brand/creatide-ai-icon.png

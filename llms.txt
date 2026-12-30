@@ -71,6 +71,22 @@ Profiles describe documented product capabilities and limitations; they are not 
 - [ImgAI](https://gameaitools.com/directory/imgai/) — Explore original static character poses and art direction before preparing production sprites.
 - [Sauravel](https://gameaitools.com/directory/sauravel/) — Discover and shape game sound effects, with optional agent-assisted integration and attribution tracking.
 
+- [FrameSprite](https://gameaitools.com/directory/framesprite/) — Turn an original character illustration into action animations and export PNG frames, GIFs or sprite sheets.
+
+- [Forge GUI](https://gameaitools.com/directory/forgegui/) — Generate promotional artwork for original Roblox experiences and refine the title in a browser editor.
+
+- [BuildYourGame](https://gameaitools.com/directory/buildyourgame/) — Describe an original game, generate a browser-playable prototype and iterate with automated playtesting.
+
+- [SpriteRun](https://gameaitools.com/directory/spriterun/) — Create original sprite grids, clean and align animation frames, then prepare engine-friendly atlases.
+
+- [Auteo](https://gameaitools.com/directory/auteo/) — Draft original instrumental themes and music for game prototypes or trailers using a browser-based creative suite.
+
+- [Imagera AI Sound & Music](https://gameaitools.com/directory/imagera/) — Add synchronized sound effects to gameplay footage or draft individual effects from text.
+
+- [Backstory Generator by ClipTalk](https://gameaitools.com/directory/cliptalk-backstory/) — Draft character histories and alternate hooks for quest design, cast planning and game narrative prototyping.
+
+- [Creatide AI](https://gameaitools.com/directory/creatide-ai/) — Prototype 3D props from images or prompts and explore related concept art and media in one browser workspace.
+
 ## Comparisons
 
 - [Meshy AI alternatives](https://gameaitools.com/comparisons/meshy-ai-alternatives/)
