@@ -87,6 +87,8 @@ Profiles describe documented product capabilities and limitations; they are not 
 
 - [Creatide AI](https://gameaitools.com/directory/creatide-ai/) — Prototype 3D props from images or prompts and explore related concept art and media in one browser workspace.
 
+- [Pocket Chimes Sound Matcher](https://gameaitools.com/directory/pocket-chimes/) — Compare short WAV effects with a small library of game-interface cues and audition three suggested matches.
+
 ## Comparisons
 
 - [Meshy AI alternatives](https://gameaitools.com/comparisons/meshy-ai-alternatives/)

@@ -48,3 +48,5 @@ Use the current `directory/thumbspawn/index.html` structure and the December 202
 - `imagera.svg`: https://imagera.ai/favicon.svg
 - `cliptalk-backstory.ico`: https://www.cliptalk.pro/favicon.ico
 - `creatide-ai.png`: https://creatide.ai/brand/creatide-ai-icon.png
+
+- `pocket-chimes.svg`: https://pocket-chimes-sound-lab.brinyatoll65.chatgpt.site/bell.svg
